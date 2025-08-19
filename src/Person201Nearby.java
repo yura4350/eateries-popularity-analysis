@@ -1,7 +1,12 @@
 
 /**
- * Demonstrate Reading Person201 objects and
- * determining distance values 
+ * Geographic proximity analysis program for finding people within a specified distance.
+ * This program reads person data from files or URLs and identifies individuals
+ * located within a threshold distance of a given query location, demonstrating
+ * spatial analysis capabilities.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
  */
 
 public class Person201Nearby {

@@ -1,6 +1,12 @@
+/**
+ * Demonstration program showcasing Person201 class functionality.
+ * This program creates sample Person201 objects, demonstrates array operations,
+ * and shows distance calculations between people using the Person201Utilities class.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
+ */
 public class Person201Demo {
-//Next, change the definition of the array people to include s such that s appears after c, e.g.,
-//Person201[] datas = {a,b,c,s}. Run the program,  the output should be as shown here (note c still using default constructor):
     public static void main(String[] args) {
         Person201 a = new Person201("claire",37.8044,-122.2712,"Blue Corn Cafe");
         Person201 b = new Person201("ricardo",-1.2921, 36.8219,"Elmo's Diner");

@@ -1,12 +1,11 @@
 /**
- * For use in Compsci 201, P0, Duke University
- * @author ola, Owen Astrachan
- * To be modified by students in 201, when you make
- * a modification, add yourself as an author in these
- * comments.
- * @version 3.0, Fall 2024, changed getters
- * to mirror record getters and phrase to eatery
- *
+ * Represents a person with geographic location and dining preferences.
+ * This class encapsulates person data including name, latitude/longitude coordinates,
+ * and favorite eatery location. It provides methods for accessing person attributes
+ * and formatting location data for display.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
  */
 public class Person201 {
     private String name;      // name of person

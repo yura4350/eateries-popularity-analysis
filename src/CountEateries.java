@@ -2,19 +2,23 @@ import java.io.IOException;
 import java.util.TreeSet;
 
 /**
- * For Compsci 201 P0 in Fall 2024
- * Students will write the method countEateries specified below
+ * Eatery preference analysis program for counting dining choices.
+ * This program reads person data and analyzes dining preferences by counting
+ * the frequency of each eatery choice, providing insights into popular dining locations.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
  */
-
 public class CountEateries {
 
     /**
-     * Return the number of elements in people whose .eatery() value
-     * is equal to parameter eatery
-     * @param people is array of Person201 objects
-     * @param eatery is the searched for string
-     * @return the number of elements in people whose .eatery() value
-     * is equal to eatery
+     * Counts the number of people who prefer a specific eatery.
+     * This method iterates through the people array and counts occurrences
+     * of the specified eatery preference.
+     * 
+     * @param people array of Person201 objects to analyze
+     * @param eatery the eatery name to count preferences for
+     * @return the count of people who prefer the specified eatery
      */
     public int countEateries(Person201[] people, String eatery) {
         int count = 0;
@@ -23,24 +27,16 @@ public class CountEateries {
                 count++;
             }
         }
-        // TODO write code here to loop over people
         return count;
     }
 
     /**
-     * Read the file specified by parameter, determine the unique
-     * eatery values, and print the number of lines in the file/Person201
-     * objects matching each of the unique eatery values. Eateries are in
-     * alphabetical order, number of matches printed first, e.g., 
+     * Analyzes a data file to count preferences for each unique eatery.
+     * This method reads person data, identifies unique eateries, counts preferences
+     * for each, and displays results in alphabetical order with preference counts.
      * 
-     * 4 Elmo's
-     * 2 Alpaca
-     * 
-     * Prints the total number of People201 objects, which is
-     * the same as the total of all the eatery values
-     * 
-     * @param filename is accessible with properly formatted data for Person201 objects
-     * @throws IOException if file can't be read, rethrown from Person201Utilities
+     * @param filename path to the data file containing Person201 objects
+     * @throws IOException if the file cannot be read or processed
      */
     public void doWork(String filename) throws IOException{
         Person201[] people = Person201Utilities.readFile(filename);

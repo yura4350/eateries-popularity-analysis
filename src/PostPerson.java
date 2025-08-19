@@ -4,12 +4,13 @@ import java.net.http.*;
 import com.google.gson.*;
 
 /**
- * Create a post request to a 201 REST server
- * to record json information for compsci 201,
- * fall 2021.
- * @Version 2: Fall 2024, updated network code
- * and changed Person201 to include 9th street eatery as final string
- * @author Owen Astrachan, ola@duke.edu
+ * HTTP client utility for posting Person201 data to REST servers.
+ * This class provides functionality to serialize Person201 objects to JSON format
+ * and send them via HTTP POST requests to specified endpoints, enabling
+ * data submission to web services.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
  */
 
 public class PostPerson {

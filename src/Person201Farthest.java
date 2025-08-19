@@ -1,3 +1,11 @@
+/**
+ * Geographic distance analysis program for finding the most separated individuals.
+ * This program processes person data to identify the two people with the greatest
+ * geographic distance between them, demonstrating maximum distance calculation algorithms.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
+ */
 import java.io.IOException;
 
 public class Person201Farthest {

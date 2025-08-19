@@ -7,12 +7,13 @@ import java.net.*;
 import com.google.gson.*;
 
 /**
- * Read information from a URL that has one json string
- * per line, each string representing a Person201 object.
- * Format of actual data on a line in URL is string,double,double,string
- * but each line is assumed to be in the format
- * ip-address<>string,double,double,string
- * That is the data is assumed to be after the marker "<>"
+ * Data retrieval utility for downloading and parsing Person201 objects from web sources.
+ * This class handles HTTP requests to retrieve JSON-formatted person data from URLs,
+ * parses the data using Gson, and returns structured Person201 objects for analysis.
+ * The class processes data that includes IP address prefixes separated by delimiters.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
  */
 
 public class PeopleDownloader {

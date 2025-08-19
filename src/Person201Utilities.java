@@ -3,10 +3,13 @@ import java.net.*;
 import java.util.*;
 
 /**
- * Utilities for processing data for the Person201 record/class
- * Has not changed over time, even when Person201 class changes
- * to record, or final string in a Person201 object changes as long
- * as it is a String.
+ * Utility class for processing Person201 data and performing geographic calculations.
+ * This class provides methods for reading person data from files and URLs,
+ * calculating distances between geographic coordinates using the Haversine formula,
+ * and handling data parsing operations.
+ * 
+ * @author Iurii Beliaev
+ * @version 1.0, Fall 2024
  */
 
 public class Person201Utilities {

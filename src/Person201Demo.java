@@ -1,0 +1,24 @@
+public class Person201Demo {
+//Next, change the definition of the array people to include s such that s appears after c, e.g.,
+//Person201[] datas = {a,b,c,s}. Run the program,  the output should be as shown here (note c still using default constructor):
+    public static void main(String[] args) {
+        Person201 a = new Person201("claire",37.8044,-122.2712,"Blue Corn Cafe");
+        Person201 b = new Person201("ricardo",-1.2921, 36.8219,"Elmo's Diner");
+        Person201 c = new Person201("Owen", 35.99, 78.90, "Dain's Place" );
+        Person201 s = new Person201("Ethan", 40.6782, 73.0442, "Monuts");
+        
+        Person201[] data = {a,b,c,s};
+
+        for(Person201 p : data) {
+            System.out.println(p);
+        }
+
+        System.out.printf("names: %s, %s, %s, %s\n",a.name(),b.name(),c.name(), s.name());
+
+        Person201 p = new Person201("Sam", 38.6, 90.19, "Common Market");                               
+        Person201 q = new Person201("Fred", 41.88, 87.63, "Local 22");                             
+                                                                                               
+        double d = Person201Utilities.distance(p,q);
+        System.out.printf("%s to %s distance = %1.3f\n",p.name(),q.name(),d);
+    }
+}

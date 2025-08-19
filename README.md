@@ -4,10 +4,6 @@
 
 This Java project analyzes the popularity of restaurants along 9th Street in Durham, NC by processing data about people's dining preferences. The project demonstrates object-oriented programming concepts, data analysis, and dynamic data processing from web sources.
 
-**Author:** Iurii Beliaev  
-**Version:** 1.0  
-**Date:** Fall 2024
-
 ## Project Goals
 
 * Implement and modify Java classes to represent people and their dining preferences
